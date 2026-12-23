@@ -1,2 +1,2 @@
 # Leetcode
-Here I will post Leetcode solutions 
+Hey, I am currently solving some Leetcode problems to strengthen my DSA concepts.
